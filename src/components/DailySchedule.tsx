@@ -9,17 +9,20 @@ import {
 } from "@/components/ui/table";
 
 const schedule = [
-  { time: "5:30 - 6:30 AM", duty: "Breakfast Preparation", coordinators: "Uday, Kalyan" },
-  { time: "6:30 - 7:30 AM", duty: "Breakfast Serving", coordinators: "Satwik, Babi" },
-  { time: "8:00 - 9:00 AM", duty: "Morning Attendance", coordinators: "Uday, Nivas" },
-  { time: "10:00 - 11:00 AM", duty: "Cafe Duties", coordinators: "Satwik, Nithin" },
-  { time: "12:30 - 2:00 PM", duty: "Lunch Management", coordinators: "Kalyan, Harsha" },
-  { time: "4:00 - 5:00 PM", duty: "Evening Cafe", coordinators: "Babi, Charan" },
-  { time: "7:00 - 9:00 PM", duty: "Dinner Supervision", coordinators: "Uday, Satwik" },
-  { time: "9:00 - 11:00 PM", duty: "Night Study Hours", coordinators: "Kalyan, Nivas, Nithin" },
-  { time: "11:00 - 11:30 PM", duty: "Night Attendance", coordinators: "Harsha, Charan" },
-  { time: "11:30 - 12:00 AM", duty: "Campus Rounds", coordinators: "Babi, Uday" },
+  { time: "5:30 - 7:30 AM", duty: "Prepare breakfast for women & monitor mess cleanliness", coordinators: "Charan Teja" },
+  { time: "6:30 - 9:00 AM", duty: "Breakfast serving & monitoring clean tables, refill items", coordinators: "Harsha, Naveen, Karthikeya, Durga Rao" },
+  { time: "8:30 AM - 12:00 PM", duty: "Cafe duty", coordinators: "Babi" },
+  { time: "12:00 - 2:00 PM", duty: "Cafe duty", coordinators: "Pavan, Uday, Kalyan" },
+  { time: "12:00 - 2:00 PM", duty: "Mess duty: book writing & monitoring lunch tables", coordinators: "Harsha, Durga Rao, Naveen" },
+  { time: "2:00 - 5:00 PM", duty: "Cafe duty", coordinators: "Satwik" },
+  { time: "6:30 - 8:15 PM", duty: "Cafe duty", coordinators: "Satwik, Babi, Karthikeya" },
+  { time: "6:20 - 8:15 PM", duty: "Night mess serving & monitoring dining area", coordinators: "Pavan, Uday, Kalyan, Nivas Bobby, Dhanunjay, Nithin, Charan Teja" },
+  { time: "7:30 - 9:00 PM", duty: "Night study hours per year block", coordinators: "Satwik (3rd), Durga Rao (2nd), Naveen & Harsha (1st)" },
+  { time: "9:30 PM", duty: "Take night attendance, collect food & accommodation fees, report", coordinators: "All coordinators" },
+  { time: "11:30 PM - 12:00 AM", duty: "Nighttime campus rounds", coordinators: "Uday, Pavan, Nithin (others join if needed)" },
+  { time: "Water/Boiler/Generator Duties", duty: "Maintain motors, tanks, and cleanliness", coordinators: "Dhanunjay, Nithin (D-block water), Nivas Bobby, Durga Rao (boiler), Harsha, Naveen, Karthikeya, Charan Teja (E-block & generator)" }
 ];
+
 
 const DailySchedule = () => {
   return (

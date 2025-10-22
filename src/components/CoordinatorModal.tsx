@@ -13,24 +13,32 @@ interface CoordinatorModalProps {
     phone: string;
     duties: string[];
   } | null;
+  dutyTitle: string;
   isOpen: boolean;
   onClose: () => void;
 }
 
-const CoordinatorModal = ({ coordinator, isOpen, onClose }: CoordinatorModalProps) => {
+
+const CoordinatorModal = ({ coordinator, dutyTitle, isOpen, onClose }: CoordinatorModalProps) => {
   if (!coordinator) return null;
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
         <DialogHeader>
-          <DialogTitle className="text-2xl flex items-center gap-3">
-            <div className="p-2 bg-primary/10 rounded-lg">
-              <User className="w-6 h-6 text-primary" />
-            </div>
-            {coordinator.name}
-          </DialogTitle>
-        </DialogHeader>
+  <DialogTitle className="flex flex-col gap-1">
+    <div className="flex items-center gap-3 text-2xl font-bold">
+      <div className="p-2 bg-primary/10 rounded-lg">
+        <User className="w-6 h-6 text-primary" />
+      </div>
+      {coordinator.name}
+    </div>
+    {/* Duty title appears right under the name */}
+    <span className="text-sm text-muted-foreground font-medium">
+      {dutyTitle}
+    </span>
+  </DialogTitle>
+</DialogHeader>
 
         <div className="space-y-6 mt-4">
           {/* Contact Info */}

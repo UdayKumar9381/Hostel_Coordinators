@@ -9,16 +9,17 @@ import {
 } from "@/components/ui/table";
 
 const contacts = [
-  { name: "Pavan", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "N. Uday Kumar", roll: "4th Year", phone: "+91 XXXXXXXXXX" },
-  { name: "Kalyan", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Satwik", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Babi", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Nivas Bobby", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Nithin", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Charan Teja", roll: "TBD", phone: "+91 XXXXXXXXXX" },
-  { name: "Harsha", roll: "TBD", phone: "+91 XXXXXXXXXX" },
+  { name: "U. Lithin Pavan Sai", roll: "226Q1A4639", phone: "+91 9290108844" },
+  { name: "N. Uday Kumar", roll: "226Q1A4229", phone: "+91 9381705581" },
+  { name: "P. Kalyan Nagu", roll: "22B21A4531", phone: "+91 6305030599" },
+  { name: "G. Sai Sathwik", roll: "236Q1A4214", phone: "+91 8367526296" },
+  { name: "Janam Babi", roll: "23B21A4357", phone: "+91 8688588641" },
+  { name: "G. Nithin Nivas Bobby", roll: "24B21A4414", phone: "+91 9063792604" },
+  { name: "D. Nithin Reddy", roll: "246Q1A4208", phone: "+91 8186070326" },
+  { name: "A. Charan Teja", roll: "246Q1A4306", phone: "+91 7780129512" },
+  { name: "A. Harshavardhan", roll: "24B21A4256", phone: "+91 9701368489" }
 ];
+
 
 const ContactTable = () => {
   return (

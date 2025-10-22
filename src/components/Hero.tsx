@@ -1,33 +1,36 @@
 import { Building2 } from "lucide-react";
 
-const Hero = () => {
+const Navbar = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-background via-secondary to-muted py-16 px-4">
-      <div className="container mx-auto text-center animate-fade-in">
-        <div className="flex justify-center mb-6">
-          <div className="p-4 bg-primary/10 rounded-2xl backdrop-blur-sm border border-primary/20">
-            <Building2 className="w-16 h-16 text-primary animate-float" />
+    <nav className="sticky top-0 z-50 bg-gradient-to-r from-background via-secondary to-muted py-4 px-4 shadow-md">
+      <div className="container mx-auto flex items-center justify-between animate-fade-in">
+        <div className="flex items-center space-x-3">
+          <div className="p-2 bg-primary/10 rounded-xl backdrop-blur-sm border border-primary/20">
+            <Building2 className="w-8 h-8 text-primary animate-float" />
+          </div>
+          <div>
+            <h1 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+              Hostel Floor Coordinators
+            </h1>
+            <p className="text-sm md:text-base text-muted-foreground">
+              D & E Block
+            </p>
           </div>
         </div>
         
-        <h1 className="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
-          Hostel Floor Coordinators
-        </h1>
-        
-        <p className="text-2xl md:text-3xl font-semibold text-foreground/90 mb-2">
-          D & E Block
-        </p>
-        
-        <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Dedicated team ensuring smooth hostel operations and student welfare
-        </p>
+        {/* Navigation Links */}
+        <div className="flex items-center space-x-6 text-foreground/90">
+          <a href="#home" className="text-sm md:text-base hover:text-primary transition-colors">Home</a>
+          <a href="#team" className="text-sm md:text-base hover:text-primary transition-colors">Team</a>
+          <a href="#contact" className="text-sm md:text-base hover:text-primary transition-colors">Contact</a>
+        </div>
       </div>
-      
+
       {/* Decorative elements */}
-      <div className="absolute top-0 right-0 w-72 h-72 bg-primary/5 rounded-full blur-3xl -z-10" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl -z-10" />
-    </section>
+      <div className="absolute top-0 right-0 w-48 h-48 bg-primary/5 rounded-full blur-2xl -z-10" />
+      <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/5 rounded-full blur-2xl -z-10" />
+    </nav>
   );
 };
 
-export default Hero;
+export default Navbar;
